@@ -1,94 +1,48 @@
-
 # Noor Al Azzawi
 
-**Software Engineer | Computer Science Graduate**
+**Software Engineer · Backend Systems · Developer Tools**
 
-AI Systems · Full-Stack Development · Performance Engineering
-
-## About Me
-
-I am a Computer Science graduate from Texas State University with a minor in Applied Mathematics. My work focuses on building reliable software systems, developer tools, AI diagnostics platforms, and full-stack applications.
-
-I am particularly interested in the intersection of software engineering, artificial intelligence, systems performance, and applied mathematics.
-
-My technical experience includes developing C++ tools, Python backend services, REST APIs, database-driven applications, and interactive dashboards, with an emphasis on software reliability, maintainability, and automated testing.
-
-## Technical Focus
-
-- Software engineering and system design
-- AI systems and voice-agent reliability
-- Hardware-aware performance validation
-- Statistical regression analysis
-- Full-stack application development
-- Backend engineering and REST APIs
-- Automated testing and software quality
-
-## Technical Skills
-
-| Category | Technologies |
-|---|---|
-| Programming Languages | Python, Java, C, C++, JavaScript, TypeScript |
-| Frontend | React, Next.js, HTML, CSS |
-| Backend | Node.js, Express.js, FastAPI, REST APIs |
-| Databases | PostgreSQL, MongoDB Atlas, MySQL, SQLite |
-| Tools & Platforms | Git, GitHub, Docker, Render, Supabase |
-| Core Concepts | Object-Oriented Programming, Data Structures, Algorithms |
+I'm a Computer Science graduate from Texas State University with a minor in Applied Mathematics. I build software that helps engineers measure performance, investigate failures, and make decisions based on evidence.
 
 ## Featured Projects
 
 ### [SiliconScope AI](https://github.com/NoorAlAzzawi/SiliconScope-AI)
 
-Hardware-aware performance validation platform designed to detect software performance regressions across code revisions.
+A performance validation tool that tracks benchmark results across code revisions and helps developers determine whether a slowdown warrants investigation.
 
-- C++20 command-line interface for benchmark workflows.
-- Statistical regression detection using Welch's t-test and Holm–Bonferroni correction.
-- Offline-first storage and cross-language data integrity verification.
-- Interactive dashboard for benchmark comparison and regression analysis.
-- Validated with 157 C++ tests, 138 backend tests, and 48 frontend tests.
+- Built a C++20 CLI that runs benchmarks, imports Google Benchmark results, and saves measurements locally before syncing them to PostgreSQL.
+- Implemented a comparison engine using Welch’s t-test and Holm–Bonferroni correction. Results surface sample size, measurement variability, and differences in hardware or build settings.
+- Built a React dashboard for inspecting raw measurements and comparing baseline and candidate runs side by side.
 
-**Technologies:** C++20, TypeScript, Node.js, Express, React, PostgreSQL, SQLite, GoogleTest.
+**Stack:** C++20, CMake, TypeScript, Node.js, React, SQLite, PostgreSQL  
+[Source code](https://github.com/NoorAlAzzawi/SiliconScope-AI) · [Interactive demo](https://nooralazzawi.github.io/SiliconScope-AI/)
 
 ### [AgentDoctor AI](https://github.com/NoorAlAzzawi/AgentDoctor-AI)
 
-AI voice-agent observability and debugging platform designed to identify conversational failures and recurring reliability issues.
+An observability tool for investigating voice-agent failures such as premature call endings, false interruptions, and suspected speech recognition errors.
 
-- Automated detection of premature call endings, false interruptions, speech recognition issues, and instruction violations.
-- Timestamped analysis of transcripts, events, and session metrics.
-- Cross-session Failure Fingerprints for recurring issue identification.
-- Analyzed 11 sessions, identifying 42 findings and 8 recurring patterns.
-- Supported by 172 backend tests and 31 frontend tests.
+- Built rule-based detectors that link findings to transcript turns, timestamps, and session events. The dashboard distinguishes confirmed observations from suspected failures.
+- Developed Failure Fingerprints to group recurring behaviors across sessions and link each pattern to its original evidence.
+- Evaluated the tool on 11 sanitized sessions, with 42 findings and 8 recurring patterns documented in the project.
 
-**Technologies:** Python, FastAPI, TypeScript, React, pytest, Vitest.
+**Stack:** Python, FastAPI, TypeScript, React, pytest, Vitest  
+[Source code and screenshots](https://github.com/NoorAlAzzawi/AgentDoctor-AI#screenshots)
 
-### [Library Management System](https://github.com/NoorAlAzzawi/library-Project)
+## Additional Projects
 
-Full-stack library management application featuring authentication, inventory management, borrowing workflows, overdue tracking, and analytics.
+| Project | What it does |
+| --- | --- |
+| [Library Management System](https://github.com/NoorAlAzzawi/library-Project) | Full-stack application for managing inventory, borrowing, overdue items, and library activity. Built with React, Express, and MongoDB. |
+| [Java Chess Game](https://github.com/NoorAlAzzawi/chess_game_code) | Java chess application with Swing and command-line interfaces, legal move validation, and checkmate detection. |
 
-**Technologies:** React, Node.js, Express, MongoDB Atlas, Mongoose, JWT, REST APIs.
+## Technical Skills
 
-### [Java Chess Game](https://github.com/NoorAlAzzawi/chess_game_code)
+- **Languages:** C++, Python, Java, JavaScript, TypeScript
+- **Backend and data:** FastAPI, Node.js, Express, REST APIs, PostgreSQL, SQLite, MongoDB
+- **Frontend:** React, Next.js, HTML, CSS
+- **Tools and testing:** Git, Docker, CMake, GoogleTest, pytest, Jest, Vitest
 
-Object-oriented chess application featuring graphical and command-line interfaces, legal move validation, and checkmate detection.
+## Connect
 
-**Technologies:** Java, Java Swing, Object-Oriented Programming.
-
-## Education
-
-**Texas State University**
-
-Bachelor of Science in Computer Science  
-Minor in Applied Mathematics  
-Graduated: May 2026
-
-**Honor:** Phi Theta Kappa Honor Society
-
-## Professional Interests
-
-Software Engineering · Artificial Intelligence · Systems Engineering · Performance Optimization · Software Reliability
-
-## Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/noor-al-azzawi-)
-- Based in Austin, Texas, USA
-
-Open to software engineering opportunities.
+Austin, TX area · Open to early-career software engineering opportunities  
+[LinkedIn](https://www.linkedin.com/in/noor-al-azzawi-)
